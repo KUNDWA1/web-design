@@ -1,0 +1,348 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* === Container for main content === */
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+/* === Navigation Bar === */
+/* === Navigation Bar === */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #7cea1b;
+    padding: 15px 20px;
+    border-radius: 8px;
+    position: relative;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.logo {
+    color: white;
+    font-size: 1.4em;
+    font-weight: bold;
+    flex: none; /* Don't stretch */
+}
+
+.logo-image {
+    height: 60px; /* Adjust height as needed */
+    width: auto; /* Maintain aspect ratio */
+    border-radius: 50%; /* Optional: Rounded corners */
+}
+
+.menu-toggle {
+    color: white;
+    font-size: 1.6em;
+    cursor: pointer;
+    margin-left: auto; /* Push to right */
+    padding: 0 10px;
+    transition: transform 0.3s ease;
+}
+
+.nav-links {
+    list-style: none;
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #22e022;
+    padding: 10px 0;
+    text-align: center;
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.nav-links.active {
+    display: flex;
+}
+
+.nav-links li {
+    margin: 8px 0;
+}
+
+.nav-links li a {
+    color: white;
+    font-size: 1em;
+    padding: 10px 20px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #ffdd57;
+}
+
+/* === Forms === */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="date"],
+select,
+button {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    width: 100%;
+}
+
+button {
+    background-color: #33e02a;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #24d71b;
+}
+
+
+
+.button {
+    background-color: #17dc0d;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #0fe71d;
+}
+
+
+
+
+/* === Tables - Full Width on Desktop, Stack on Mobile === */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #fff;
+}
+
+th, td {
+    min-width: 120px;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background-color: #26ce0c;
+    color: white;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Responsive Table - Stack on Mobile */
+@media (max-width: 600px) {
+    table, thead, tbody, th, td, tr {
+        display: block;
+    }
+
+    thead {
+        display: none;
+    }
+
+    tr {
+        margin-bottom: 15px;
+    }
+
+    td {
+        display: flex;
+        justify-content: space-between;
+        padding-left: 50%;
+        position: relative;
+    }
+
+    td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 10px;
+        font-weight: bold;
+    }
+}
+
+/* === Messages === */
+.success, .error {
+    text-align: center;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.success {
+    background-color: #d4edda;
+    color: green;
+}
+
+.error {
+    background-color: #f8d7da;
+    color: red;
+}
+
+/* === Login Page === */
+.login-body {
+    background-color: #e9ecef;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-container {
+    background: #ffffff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+.login-container h2 {
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+/* === Dashboard Cards === */
+.dashboard {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    padding: 20px;
+    width: 100%;
+    max-width: 250px;
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    color: #1edc0d;
+}
+
+.card p {
+    font-size: 1em;
+    color: #555;
+}
+
+.actions {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.actions a {
+    display: inline-block;
+    margin: 10px 5px;
+    padding: 10px 20px;
+    background-color: #032c58;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    width: 100%;
+    max-width: 200px;
+}
+
+.actions a:hover {
+    background-color: #0056b3;
+}
+
+/* === Table Actions (Edit/Delete) === */
+table button,
+table a.delete-btn {
+    margin: 5px;
+    font-size: 0.9em;
+    padding: 5px 10px;
+    text-decoration: none;
+    border-radius: 4px;
+    display: inline-block;
+    width: auto;
+}
+
+table button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+table button:hover {
+    background-color: #218838;
+}
+
+table a.delete-btn {
+    background-color: #dc3545;
+    color: white;
+}
+
+table a.delete-btn:hover {
+    background-color: #c82333;
+}
+
+/* === Responsive Table Inputs === */
+table input[type="text"] {
+    width: 100%;
+    padding: 5px;
+    font-size: 0.95em;
+}
